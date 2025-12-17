@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Feedback Portal</title>
+</head>
+<body bgcolor="#f9e6ff" text="black">
+ 
+<font type="Arial" size="4">
+<center>
+    <h1><u>STUDENT FEEDBACK PORTAL</u></h1>
+    <h3>We value your opinions — help us improve together!</h3>
+    <!-- Feedback Form -->
+    <h2>Feedback Form</h2>
+    <form>
+        <table border="2" cellpadding="8" bgcolor="#ffffff">
+            <tr>
+                <td><b>Student Name:</b></td>
+                <td><input type="text" name="name"></td>
+            </tr>
+	    <tr>
+	        <td><b>Roll Number:</b></td>
+		<td><input type="text" name="roll number"></td>
+	    </tr>
+	    <tr>
+		<td><b>Branch:</b></td>
+		<td><select name="department"><option value="CSE">CSE
+		<option value="ECE">ECE</option>
+		<option value="AIDS">AIDS</option>
+		<option value="AIML">AIML</option>
+		</td>
+	    </tr>
+	    <tr>
+                <td><b>Gender:</b></td>
+                <td><input type="radio" name="gender" value="Male">Male
+		<input type="radio" name="gender" value="female">Female</td>
+            </tr>
+	    <tr>
+                <td><b>Subject:</b></td>
+                <td><input type="text" name="subject"></td>
+            </tr>
+            <tr>
+                <td><b>Faculty Name:</b></td>
+                <td><input type="text" name="faculty"></td>
+            </tr>
+            <tr>
+                <td><b>Rating (1–5):</b></td>
+                <td><input type="number" min="1" max="5" name="rating"></td>
+            </tr>
+            <tr>
+                <td><b>Comments:</b></td>
+                <td><textarea rows="4" cols="30"></textarea></td>
+            </tr>
+            <tr>
+                <td colspan="2" align="center">
+                    <input type="submit" value="Submit Feedback">
+                    <input type="reset" value="Clear">
+                </td>
+            </tr>
+        </table>
+    </form>
+
+    <br><br>
+</body>
+</html>

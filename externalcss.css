@@ -1,0 +1,53 @@
+/* Page background */
+body {
+    background-color: orchid;   
+    font-family: Algerian;
+}
+
+/* Main heading */
+h1 {
+    color: dark blue;              
+    text-align: center;
+    letter-spacing: 2px;
+    margin-top: 20px;
+    font-size: 34px;
+    letter-spacing:2px;
+}
+
+/* Main table box */
+table {
+    background: white;
+    padding: 15px;
+    margin-top: 25px;
+    box-shadow: 0 0 12px rgba(0,0,0,0.15);
+    font-family:arial;
+}
+
+/* Welcome heading */
+h2 {
+    color: medium blue;              
+    font-size: 26px;
+}
+
+/* Paragraph text */
+p {
+    color: #333;
+    font-size: 18px;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+/* Button-style link */
+a {
+    background: #1976d2;         /* blue button */
+    text-decoration:none;
+    padding: 10px 22px;
+    display: inline-block;
+    margin-top: 10px;
+    font-size: 18px;
+
+}
+
+a:hover {
+    background: darker blue;         
+}
